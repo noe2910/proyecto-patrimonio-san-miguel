@@ -9,12 +9,10 @@
 </head>
 <body>
 
-    
     <!-- Navegación -->
-    <nav class="navbar">
+    <nav class="navbar" id="mainNavbar">
         <div class="logo">✨ Patrimonio San Miguel 🌿</div>
         <ul class="nav-links">
-            <li><a href="#inicio" class="active">Inicio</a></li>
             <li><a href="#equipo">Equipo</a></li>
             <li><a href="#inventario">Inventario</a></li>
             <li><a href="#fichas">Fichas Técnicas</a></li>
@@ -32,17 +30,21 @@
             <h1>Capilla de la Medalla Milagrosa<br> y <br>Laguna de Olomega</h1>
             <h2>Patrimonio Cultural y Natural de San Miguel Centro</h2>
             <p><strong>San Miguel Centro</strong> reúne espacios que cuentan la historia de sus comunidades y ecosistemas que sostienen la vida de la región oriental de El Salvador. Este sitio web presenta información sobre ambos bienes patrimoniales y reúne propuestas para <strong>contribuir a su conservación</strong>.</p>
-            <a href="#equipo" class="btn-primary">Explorar el proyecto</a>
+            <a href="#equipo" class="btn-primary" id="btnExplorar">Explorar el proyecto</a>
         </div>
     </header>
 
-       <!-- Etapa 1: Inventario -->
+    <!-- Etapa 1: Inventario -->
     <section id="inventario" class="section page-section">
         <div class="container">
             <h2 class="section-title">Etapa 1: Inventario del Patrimonio</h2>
+
+            <div class="campo-nota-metodologica">
+                <p><strong>Inventario inicial:</strong> Para este inventario se seleccionan dos bienes relacionados con el municipio de San Miguel Centro: la Capilla de la Medalla Milagrosa, ubicada en el distrito de San Miguel, y la Laguna de Olomega, humedal cuya ficha Ramsar menciona como centros poblacionales cercanos a San Miguel y Chirilagua, además de El Carmen, en La Unión. La organización municipal actual agrupa los distritos de San Miguel y Chirilagua dentro del municipio de San Miguel Centro.</p>
+            </div>
             
-            <!-- TABLA DE INVENTARIO (Requisito de la rúbrica) -->
-            <div class="table-responsive" style="margin-bottom: 3rem;">
+            <!-- TABLA DE INVENTARIO -->
+            <div class="table-responsive" style="margin-bottom: 2rem;">
                 <table>
                     <thead>
                         <tr>
@@ -57,326 +59,335 @@
                             <td><strong>Capilla de la Medalla Milagrosa</strong> (antigua capilla del Hospital San Juan de Dios)</td>
                             <td>Patrimonio cultural material inmueble. Edificio religioso neogótico con valores histórico, arquitectónico, artístico, religioso e identitario.</td>
                             <td>Monumento Nacional, declarado por Decreto Legislativo el 26 de marzo de 1987. Cuenta además con el emblema Escudo Azul de la Convención de La Haya desde el 28 de julio de 2005. La Ley Especial de Protección al Patrimonio Cultural (Decreto 513) establece el marco general de protección del patrimonio cultural.</td>
-                            <td>elsalvador.com (2024); Escenario (2021); El Salvador, Decreto 513 (1993).</td>
+                            <td>elsalvador.com (2024); Escenario (2021); Ministerio de Cultura de El Salvador (2021); El Salvador. Asamblea Legislativa (1993, Decreto 513).</td>
                         </tr>
                         <tr>
                             <td><strong>Laguna de Olomega</strong></td>
                             <td>Patrimonio natural; humedal de agua dulce de importancia ecológica y social.</td>
-                            <td>Sitio Ramsar n.º 1899, designado el 2 de febrero de 2010. La categoría Ramsar es un reconocimiento internacional. No se debe convertir automáticamente en una categoría nacional de Área Natural Protegida ni asignar a todo el humedal una categoría de la Ley de Áreas Naturales Protegidas sin comprobar una declaratoria nacional específica.</td>
-                            <td>Secretaría de la Convención de Ramsar (2021); MARN (2019); El Salvador, Decreto 579 (2005).</td>
+                            <td>Sitio Ramsar n.º 1899, designado el 2 de febrero de 2010 por cumplir criterios de importancia internacional (humedal representativo del oriente salvadoreño, soporte de biodiversidad y especies amenazadas, refugio de aves acuáticas y funciones hidrológicas en la cuenca del río Grande de San Miguel). La categoría Ramsar es un reconocimiento internacional; no se debe convertir automáticamente en una categoría nacional de Área Natural Protegida ni asignar a todo el humedal una categoría de la Ley de Áreas Naturales Protegidas (Decreto 579) sin comprobar una declaratoria nacional específica.</td>
+                            <td>Secretaría de la Convención de Ramsar (2021); MARN (2019); El Salvador. Asamblea Legislativa (2005, Decreto 579).</td>
                         </tr>
                     </tbody>
                 </table>
             </div>
 
+            <div class="registro-campo" style="margin-bottom: 2.5rem;">
+                <h4>⚖️ Relación con las leyes y categorías mencionadas en la guía</h4>
+                <p class="campo-dato" style="margin-bottom: 0.8rem;">La Laguna de Olomega se registra como Sitio Ramsar n.º 1899. La ficha oficial indica que fue designada el 2 de febrero de 2010 y que tiene una superficie de 7,556.8 hectáreas (Secretaría de la Convención de Ramsar, 2021). En relación con los criterios Ramsar, dicha ficha y el Plan de Manejo (MARN, 2019) destacan que constituye el mayor cuerpo natural de agua dulce de la región oriental, sostiene hábitats y especies amenazadas, funciona como refugio de aves acuáticas migratorias y residentes, y cumple funciones hidrológicas clave en la cuenca del río Grande de San Miguel. La Convención Ramsar constituye una figura internacional para la conservación y el uso racional de los humedales. La Ley de Áreas Naturales Protegidas de El Salvador regula el establecimiento y manejo de las Áreas Naturales Protegidas nacionales (El Salvador. Asamblea Legislativa, 2005); por ello, la designación Ramsar y la declaratoria nacional son instrumentos diferentes. En este trabajo no se asigna a toda la Laguna de Olomega una categoría nacional de reserva natural, parque nacional o área de manejo de hábitat sin una resolución que lo demuestre.</p>
+                <p class="campo-dato" style="margin-bottom: 0.8rem;">La Capilla de la Medalla Milagrosa se clasifica como patrimonio cultural material inmueble. La Ley Especial de Protección al Patrimonio Cultural de El Salvador (Decreto Legislativo n.º 513, de 1993) constituye el marco general para el rescate, investigación, conservación, protección y valoración del patrimonio cultural (El Salvador. Asamblea Legislativa, 1993). La prensa y el Ministerio de Cultura informan que la capilla fue declarada Monumento Nacional mediante Decreto Legislativo el 26 de marzo de 1987 y que cada año la Dirección de Registro de Bienes Culturales conmemora esa declaratoria (elsalvador.com, 2024; Escenario, 2021; Ministerio de Cultura de El Salvador, 2021). Las fuentes consultadas no indican el número del decreto ni su fecha de publicación en el Diario Oficial, por lo que este inventario registra únicamente la fecha de la declaratoria. Se eligió este bien porque conserva su estructura: es el único edificio del antiguo Hospital San Juan de Dios que ha sobrevivido y, según la prensa, su infraestructura quedó intacta tras la mudanza del hospital en 1985 (elsalvador.com, 2024). El equipo visitó la capilla el martes 8 de diciembre de 2026 a las 11:30 a. m. y la Laguna de Olomega el viernes 11 de diciembre de 2026 a las 9:40 a. m. (ver bitácora de campo).</p>
+                <p class="campo-dato"><strong>Nota sobre el nombre municipal:</strong> la ficha Ramsar publicada en 2021 utiliza la organización territorial de ese momento y menciona San Miguel y Chirilagua como municipios cercanos. La Ley Especial para la Reestructuración Municipal reorganizó el territorio y actualmente ambos son distritos del municipio de San Miguel Centro (Asamblea Legislativa de la República de El Salvador, s. f.). Olomega también se relaciona con localidades de El Carmen, departamento de La Unión; por tanto, el humedal no pertenece exclusivamente a San Miguel Centro.</p>
+            </div>
+
             <!-- Visor de PDF incrustado -->
             <div class="pdf-viewer-container">
                 <h3>Documento Oficial (PDF)</h3>
-                
-                <!-- El visor del PDF -->
                 <iframe src="assets/pdf/inventario.pdf" class="pdf-iframe" title="PDF del Inventario del Patrimonio"></iframe>
-                
-                <!-- Botón de descarga directa -->
                <a href="assets/pdf/inventario.pdf" download="inventario.pdf" class="btn-download">📥 Descargar PDF de Inventario</a>
             </div>
-
         </div>
     </section>
 
     <!-- Etapa 2: Fichas Técnicas -->
-<section id="fichas" class="section bg-light page-section">
-    <div class="container">
-        <h2 class="section-title">Etapa 2: Fichas Técnicas</h2>
-        <div class="grid-fichas">
-            
-            <!-- Ficha Capilla de la Medalla Milagrosa -->
-            <div class="card">
-                <figure class="foto-ficha">
-                    <!-- Nombres corregidos según tu carpeta -->
-                    <img src="assets/img/Capilla_medalla_milagrosa.JPG" onerror="this.onerror=null;this.src='https://commons.wikimedia.org/wiki/Special:FilePath/Capilla_medalla_milagrosa.JPG?width=1000';" alt="Capilla de la Medalla Milagrosa, San Miguel" class="foto-img" loading="lazy">
-                    <figcaption>Foto oficial. Crédito: Aguilera, S. (2013, 24 de septiembre). Wikimedia Commons, licencia CC BY-SA 3.0.</figcaption>
-                </figure>
-                <div class="card-body">
-                    <h3>Capilla de la Medalla Milagrosa</h3>
-                    <p class="subtitle">popularmente conocida como: «la Medalla Milagrosa» / antigua capilla del Hospital Nacional San Juan de Dios</p>
-                    <p class="subtitle">Monumento Nacional (Decreto Legislativo, 26 de marzo de 1987)</p>
-                    
-                    <div class="ficha-content">
-                        <div class="ficha-item">
-                            <h4>📌 Tipo</h4>
-                            <p>Cultural material inmueble. Edificio religioso de estilo neogótico, antigua capilla del Hospital Nacional San Juan de Dios.</p>
-                        </div>
+    <section id="fichas" class="section bg-light page-section">
+        <div class="container">
+            <h2 class="section-title">Etapa 2: Fichas Técnicas</h2>
+
+            <div class="fichas-filtros" role="region" aria-label="Clasificación de fichas por tipo de patrimonio">
+                <button type="button" class="filtro-btn active" data-filter="all">Todas las fichas (2)</button>
+                <button type="button" class="filtro-btn" data-filter="cultural">🏛️ Patrimonio Cultural (1)</button>
+                <button type="button" class="filtro-btn" data-filter="natural">🌿 Patrimonio Natural (1)</button>
+            </div>
+
+            <div class="grid-fichas">
+                
+                <!-- Ficha Capilla -->
+                <div class="card ficha-card" data-categoria="cultural">
+                    <figure class="foto-ficha">
+                        <img src="assets/img/Capilla_medalla_milagrosa.JPG" onerror="this.onerror=null;this.src='https://commons.wikimedia.org/wiki/Special:FilePath/Capilla_medalla_milagrosa.JPG?width=1000';" alt="Capilla de la Medalla Milagrosa, San Miguel" class="foto-img" loading="lazy">
+                        <figcaption>Fotografía de referencia. Crédito: Aguilera, S. (2013, 24 de septiembre). Wikimedia Commons, licencia CC BY-SA 3.0.</figcaption>
+                    </figure>
+                    <div class="card-body">
+                        <h3>Capilla de la Medalla Milagrosa de San Miguel</h3>
+                        <p class="subtitle">Popularmente conocida como «la Medalla Milagrosa» / antigua capilla del Hospital Nacional San Juan de Dios</p>
+                        <p class="subtitle">Monumento Nacional (Decreto Legislativo, 26 de marzo de 1987)</p>
                         
-                        <div class="ficha-item">
-                            <h4>🛡️ Categoría o figura de protección</h4>
-                            <p>Monumento Nacional, declarado mediante Decreto Legislativo el 26 de marzo de 1987; cada año la Dirección de Registro de Bienes Culturales del Ministerio de Cultura conmemora esa declaratoria. Desde el 28 de julio de 2005 cuenta con el emblema Escudo Azul de la Convención de La Haya de 1954, que señala bienes culturales protegidos en caso de conflicto armado. Su protección se analiza además dentro de la Ley Especial de Protección al Patrimonio Cultural (Decreto 513).</p>
-                        </div>
-                        
-                        <div class="ficha-item">
-                            <h4>📍 Ubicación</h4>
-                            <p>Avenida María Loucel (7.ª avenida norte), entre la 4.ª y la 6.ª calle poniente; distrito de San Miguel, municipio de San Miguel Centro, departamento de San Miguel, El Salvador.</p>
-                        </div>
-                        
-                        <div class="ficha-item">
-                            <h4>📖 Descripción</h4>
-                            <p>Su construcción inició en 1904 dentro del antiguo Hospital San Juan de Dios por iniciativa de sor María Morín y abrió al público hacia 1914. De estilo neogótico, está edificada en ladrillo pintado de blanco, con una sola nave, cielo falso de madera en forma de bóveda apuntada y diecinueve vitrales franceses, siendo el único inmueble del antiguo complejo hospitalario que aún se conserva (elsalvador.com, 2024; Escenario, 2021).</p>
-                        </div>
-                        
-                        <div class="ficha-item">
-                            <h4>✨ Valor patrimonial</h4>
-                            <p>Tiene valor histórico por ser el único edificio que sobrevive del antiguo hospital y por su vínculo con la labor de las Hermanas de la Caridad; arquitectónico y estético por su lenguaje neogótico, sus materiales y sus vitrales franceses; religioso y social como lugar de oración; e identitario porque es un referente reconocido de la memoria de San Miguel.</p>
-                        </div>
-                        
-                        <div class="ficha-item">
-                            <h4>⚠️ Estado de conservación y amenazas</h4>
-                            <p>Según elsalvador.com (2024), tras la mudanza del hospital en 1985 la infraestructura de la capilla quedó intacta, y las fuentes consultadas no reportan daños graves ni intervenciones que alteren su estructura. No se localizó un informe técnico público reciente, por lo que el estado actual debe verificarse en campo. Por ser un edificio de más de un siglo, son amenazas potenciales la humedad y las filtraciones (que pueden afectar el cielo falso de madera y los acabados), los sismos, la fragilidad de los vitrales y la pérdida de su contexto original, pues el resto del hospital ya no existe. Esta información no sustituye una inspección del equipo ni un dictamen técnico.</p>
+                        <div class="ficha-content">
+                            <div class="ficha-item">
+                                <h4>📌 Tipo</h4>
+                                <p>Cultural material inmueble. Edificio religioso de estilo neogótico.</p>
+                            </div>
+                            
+                            <div class="ficha-item">
+                                <h4>🛡️ Categoría o figura de protección</h4>
+                                <p>Monumento Nacional, declarado mediante Decreto Legislativo el 26 de marzo de 1987; cada año la Dirección de Registro de Bienes Culturales del Ministerio de Cultura conmemora esa declaratoria. Desde el 28 de julio de 2005 cuenta con el emblema Escudo Azul de la Convención de La Haya de 1954, que señala bienes culturales protegidos en caso de conflicto armado. Su protección se analiza además dentro de la Ley Especial de Protección al Patrimonio Cultural (Decreto 513) (elsalvador.com, 2024; Escenario, 2021; Ministerio de Cultura de El Salvador, 2021).</p>
+                            </div>
+                            
+                            <div class="ficha-item">
+                                <h4>📍 Ubicación</h4>
+                                <p>Avenida María Loucel (7.ª avenida norte), entre la 4.ª y la 6.ª calle poniente; distrito de San Miguel, municipio de San Miguel Centro, departamento de San Miguel, El Salvador.</p>
+                            </div>
+                            
+                            <div class="ficha-item">
+                                <h4>📖 Descripción</h4>
+                                <p>Su construcción inició en 1904 dentro del antiguo Hospital San Juan de Dios por iniciativa de sor María Morín y abrió al público hacia 1914. De estilo neogótico, está edificada en ladrillo pintado de blanco, con una sola nave, cielo falso de madera en forma de bóveda apuntada y diecinueve vitrales franceses, siendo el único inmueble del antiguo complejo hospitalario que aún se conserva (elsalvador.com, 2024; Escenario, 2021; Ministerio de Cultura de El Salvador, 2021).</p>
+                            </div>
+                            
+                            <div class="ficha-item">
+                                <h4>✨ Valor patrimonial</h4>
+                                <p>Tiene valor histórico por ser el único edificio que sobrevive del antiguo hospital y por su vínculo con la labor de las Hermanas de la Caridad; arquitectónico y estético por su lenguaje neogótico, sus materiales y sus vitrales franceses; religioso y social como lugar de oración; e identitario porque es un referente reconocible de la memoria de San Miguel.</p>
+                            </div>
+                            
+                            <div class="ficha-item">
+                                <h4>⚠️ Estado de conservación y amenazas</h4>
+                                <p>Según elsalvador.com (2024), tras la mudanza del hospital en 1985 la infraestructura de la capilla quedó intacta, y las fuentes consultadas no reportan daños graves ni intervenciones que alteren su estructura. No se localizó un informe técnico público reciente; en la verificación exterior realizada por el equipo en campo (8 de diciembre de 2026) no se apreciaron daños visibles graves en su fachada. Por ser un edificio de más de un siglo, son amenazas potenciales la humedad y las filtraciones (que pueden afectar el cielo falso de madera y los acabados), los sismos, la fragilidad de los vitrales y la pérdida de su contexto original, pues el resto del hospital ya no existe. Esta valoración documental y observación exterior no sustituye un dictamen técnico especializado.</p>
+                            </div>
+
+                            <div class="ficha-item">
+                                <h4>🛠️ Tipo de conservación aplicable</h4>
+                                <p>Preventiva: inspección y mantenimiento periódico de cubierta, canaletas, drenajes y cielo falso; control de humedad; protección de los vitrales; registro fotográfico de muros y grietas. Curativa/restauración: solo cuando un diagnóstico técnico lo justifique, con materiales compatibles y respetando su estructura original y su carácter de Monumento Nacional.</p>
+                            </div>
+                            
+                            <div class="ficha-item">
+                                <h4>🤝 Actores involucrados</h4>
+                                <p>Ministerio de Cultura (Dirección de Registro de Bienes Culturales); Diócesis de San Miguel y comunidad religiosa vinculada al templo; Alcaldía de San Miguel Centro; especialistas en conservación y arquitectura; centros educativos, universidades y visitantes.</p>
+                            </div>
+
+                            <div class="ficha-item">
+                                <h4>🧭 Información de campo (dato proveniente del trabajo de campo)</h4>
+                                <p>En la visita realizada el martes 8 de diciembre de 2026 a las 11:30 a. m. se observó el exterior del inmueble en buen estado aparente de conservación de su fachada neogótica y se conversó con una persona conocedora del templo (testimonio anónimo con consentimiento verbal), quien destacó su valor religioso e identitario para San Miguel y la necesidad de promover visitas educativas y mantenimiento preventivo.</p>
+                            </div>
                         </div>
 
-                        <div class="ficha-item">
-                            <h4>🛠️ Tipo de conservación aplicable</h4>
-                            <p>Preventiva: inspección y mantenimiento periódico de cubierta, canaletas, drenajes y cielo falso; control de humedad; protección de los vitrales; registro fotográfico de muros y grietas. Curativa/restauración: solo cuando un diagnóstico técnico lo justifique, con materiales compatibles y respetando su estructura original y su carácter de Monumento Nacional.</p>
-                        </div>
-                        
-                        <div class="ficha-item">
-                            <h4>🤝 Actores involucrados</h4>
-                            <p>Ministerio de Cultura (Dirección de Registro de Bienes Culturales); Diócesis de San Miguel y comunidad religiosa vinculada al templo; Alcaldía de San Miguel Centro; especialistas en conservación y arquitectura; centros educativos, universidades y visitantes.</p>
-                        </div>
-
-                        <div class="ficha-item">
-                            <h4>🧭 Información de campo (dato proveniente del trabajo de campo)</h4>
-                            <p>En la visita realizada el 8 de diciembre de 2026 se observó el exterior del inmueble en buen estado aparente de conservación de su fachada neogótica y se conversó con una persona conocedora del templo (testimonio anónimo), quien destacó su valor religioso e identitario para San Miguel y la necesidad de promover visitas educativas y mantenimiento preventivo.</p>
+                        <div class="ficha-links">
+                            <h4>📚 Fuentes (Formato APA)</h4>
+                            <p class="apa-text">
+                                Aguilera, S. (2013, 24 de septiembre). <em>Capilla medalla milagrosa</em> [Fotografía]. Wikimedia Commons. 
+                                <a href="https://commons.wikimedia.org/wiki/File:Capilla_medalla_milagrosa.JPG" target="_blank" rel="noopener noreferrer" class="apa-link">https://commons.wikimedia.org/wiki/File:Capilla_medalla_milagrosa.JPG</a>
+                            </p>
+                            <p class="apa-text">
+                                El Salvador. Asamblea Legislativa. (1993, 26 de mayo). <em>Ley Especial de Protección al Patrimonio Cultural de El Salvador</em> (Decreto Legislativo n.º 513). <em>Diario Oficial</em>, tomo 319. 
+                                <a href="https://www.jurisprudencia.gob.sv/busqueda/showFile.php?bd=2&amp;cesta=0&amp;data=DocumentosBoveda%2FD%2F2%2F1990-1999%2F1993%2F05%2F889EC.PDF&amp;fecha=26%2F05%2F1993&amp;number=559596&amp;numero=LEY%3DESPECIAL%3DDE%3DPROTECCION%3DAL%3DPATRIMONIO%3DCULTURAL%3DDE%3DEL%3DSALVADOR&amp;singlePage=false" target="_blank" rel="noopener noreferrer" class="apa-link">https://www.jurisprudencia.gob.sv/busqueda/showFile.php?bd=2&amp;cesta=0&amp;data=DocumentosBoveda%2FD%2F2%2F1990-1999%2F1993%2F05%2F889EC.PDF</a>
+                            </p>
+                            <p class="apa-text">
+                                elsalvador.com. (2024). <em>La ciudad de San Miguel cumplió 494 años de fundación</em>. 
+                                <a href="https://www.elsalvador.com/h-noticias/h-nacional/san-miguel-alcaldia-municipal-de-centro-historia-salvadorena-antigua-contemporanea-moderna-historiador-/1144719/2024/" target="_blank" rel="noopener noreferrer" class="apa-link">https://www.elsalvador.com/h-noticias/h-nacional/san-miguel-alcaldia-municipal-de-centro-historia-salvadorena-antigua-contemporanea-moderna-historiador-/1144719/2024/</a>
+                            </p>
+                            <p class="apa-text">
+                                Escenario. (2021, 2 de abril). <em>Medalla Milagrosa de San Miguel cumplió 34 años como Monumento Nacional</em>. 
+                                <a href="https://escenariosv.opennemas.com/articulo/Espectaculosycultura/medalla-milagrosa-san-miguel-cumplio-34-anos-como-monumento-nacional/20210402015932004857.html" target="_blank" rel="noopener noreferrer" class="apa-link">https://escenariosv.opennemas.com/articulo/Espectaculosycultura/medalla-milagrosa-san-miguel-cumplio-34-anos-como-monumento-nacional/20210402015932004857.html</a>
+                            </p>
+                            <p class="apa-text">
+                                Ministerio de Cultura de El Salvador. (2021, 26 de marzo). <em>Medalla Milagrosa de San Miguel cumplió 34 años como Monumento Nacional</em>. 
+                                <a href="https://www.cultura.gob.sv/medalla-milagrosa-de-san-miguel-cumplio-34-anos-como-monumento-nacional-2/" target="_blank" rel="noopener noreferrer" class="apa-link">https://www.cultura.gob.sv/medalla-milagrosa-de-san-miguel-cumplio-34-anos-como-monumento-nacional-2/</a>
+                            </p>
                         </div>
                     </div>
+                </div>
 
-                    <!-- FORMATO APA -->
-                    <div class="ficha-links">
-                        <h4>📚 Fuentes (Formato APA)</h4>
-                        <p class="apa-text">
-                            Aguilera, S. (2013, 24 de septiembre). <em>Capilla medalla milagrosa</em> [Fotografía]. Wikimedia Commons. 
-                            <a href="https://commons.wikimedia.org/wiki/File:Capilla_medalla_milagrosa.JPG" target="_blank" rel="noopener noreferrer" class="apa-link">https://commons.wikimedia.org/wiki/File:Capilla_medalla_milagrosa.JPG</a>
-                        </p>
-                        <p class="apa-text">
-                            El Salvador, Asamblea Legislativa. (1993, 26 de mayo). <em>Ley Especial de Protección al Patrimonio Cultural de El Salvador</em> (Decreto Legislativo n.º 513). <em>Diario Oficial</em>, tomo 319. 
-                            <a href="https://www.jurisprudencia.gob.sv/busqueda/showFile.php?bd=2&cesta=0&data=DocumentosBoveda%2FD%2F2%2F1990-1999%2F1993%2F05%2F889EC.PDF&fecha=26%2F05%2F1993&number=559596&numero=LEY%3DESPECIAL%3DDE%3DPROTECCION%3DAL%3DPATRIMONIO%3DCULTURAL%3DDE%3DEL%3DSALVADOR&singlePage=false" target="_blank" rel="noopener noreferrer" class="apa-link">https://www.jurisprudencia.gob.sv/busqueda/showFile.php?bd=2&amp;cesta=0&amp;data=DocumentosBoveda%2FD%2F2%2F1990-1999%2F1993%2F05%2F889EC.PDF</a>
-                        </p>
-                        <p class="apa-text">
-                            elsalvador.com. (2024). <em>La ciudad de San Miguel cumplió 494 años de fundación</em>. 
-                            <a href="https://www.elsalvador.com/h-noticias/h-nacional/san-miguel-alcaldia-municipal-de-centro-historia-salvadorena-antigua-contemporanea-moderna-historiador-/1144719/2024/" target="_blank" rel="noopener noreferrer" class="apa-link">https://www.elsalvador.com/h-noticias/h-nacional/san-miguel-alcaldia-municipal-de-centro-historia-salvadorena-antigua-contemporanea-moderna-historiador-/1144719/2024/</a>
-                        </p>
-                        <p class="apa-text">
-                            Escenario. (2021, 2 de abril). <em>Medalla Milagrosa de San Miguel cumplió 34 años como Monumento Nacional</em>. 
-                            <a href="https://escenariosv.opennemas.com/articulo/Espectaculosycultura/medalla-milagrosa-san-miguel-cumplio-34-anos-como-monumento-nacional/20210402015932004857.html" target="_blank" rel="noopener noreferrer" class="apa-link">https://escenariosv.opennemas.com/articulo/Espectaculosycultura/medalla-milagrosa-san-miguel-cumplio-34-anos-como-monumento-nacional/20210402015932004857.html</a>
-                        </p>
+                <!-- Ficha Olomega -->
+                <div class="card ficha-card" data-categoria="natural">
+                    <figure class="foto-ficha">
+                        <img src="assets/img/Laguna_de_olomega.jpg" onerror="this.onerror=null;this.src='https://commons.wikimedia.org/wiki/Special:FilePath/Laguna_de_olomega.jpg?width=1000';" alt="Laguna de Olomega" class="foto-img" loading="lazy">
+                        <figcaption>Fotografía de referencia. Crédito: Brito, D. (2006, 27 de diciembre). Wikimedia Commons, licencia CC BY-SA 2.0.</figcaption>
+                    </figure>
+                    <div class="card-body">
+                        <h3>Laguna de Olomega</h3>
+                        <p class="subtitle">Humedal de Importancia Internacional — Sitio Ramsar n.º 1899</p>
+                        <p class="subtitle">Patrimonio Natural (designación Ramsar, 2 de febrero de 2010)</p>
+                        
+                        <div class="ficha-content">
+                            <div class="ficha-item">
+                                <h4>📌 Tipo</h4>
+                                <p>Natural; humedal de agua dulce con espejo de agua, comunidades acuáticas y áreas de pantano herbáceo.</p>
+                            </div>
+                            
+                            <div class="ficha-item">
+                                <h4>🛡️ Categoría o figura de protección</h4>
+                                <p>Humedal de Importancia Internacional incluido en la Lista Ramsar el 2 de febrero de 2010. La ficha de Ramsar registra 7,556.8 hectáreas. La designación Ramsar no equivale automáticamente a que toda el área sea un Área Natural Protegida nacional.</p>
+                            </div>
+                            
+                            <div class="ficha-item">
+                                <h4>📍 Ubicación</h4>
+                                <p>Oriente de El Salvador, entre los departamentos de San Miguel y La Unión. La ficha Ramsar señala como centros poblacionales cercanos San Miguel y Chirilagua, en San Miguel, y El Carmen, en La Unión. Con la reorganización municipal, los antiguos municipios de San Miguel y Chirilagua son distritos del municipio de San Miguel Centro.</p>
+                            </div>
+                            
+                            <div class="ficha-item">
+                                <h4>📖 Descripción</h4>
+                                <p>Es el mayor cuerpo natural de agua dulce de la región oriental de El Salvador. Su humedal comprende espejo de agua, islas, vegetación acuática, pantanos herbáceos y pastizales inundables conectados hidrológicamente con la cuenca del río Grande de San Miguel, presentando variaciones estacionales en su nivel hídrico (Secretaría de la Convención de Ramsar, 2021).</p>
+                            </div>
+                            
+                            <div class="ficha-item">
+                                <h4>✨ Valor patrimonial</h4>
+                                <p>Posee valor ecológico por los hábitats y especies que sostiene; valor científico para el estudio de humedales y calidad del agua; valor económico por la pesca y otras actividades locales; y valor social y cultural por los conocimientos y prácticas de las comunidades ribereñas.</p>
+                            </div>
+                            
+                            <div class="ficha-item">
+                                <h4>⚠️ Estado de conservación y amenazas</h4>
+                                <p>La ficha Ramsar identifica contaminación del agua por desechos orgánicos e inorgánicos y agroquímicos, y señala que las aguas residuales domésticas se descargaban directamente al humedal (Secretaría de la Convención de Ramsar, 2021). Un estudio publicado en 2022 reportó alteraciones físico-químicas y presencia de coliformes, incluida E. coli (Bermúdez de Diaz &amp; Canales, 2022). Un trabajo académico de la UES depositado en 2025 resume además presiones como aguas residuales sin tratamiento, deforestación, ganadería, quemas agrícolas y especies invasoras (Arévalo Villalta et al., 2025). Estas son amenazas documentadas por las fuentes citadas, complementadas con la percepción recogida en el sector visitado por el equipo el 11 de diciembre de 2026 (ver apartado de campo).</p>
+                            </div>
+
+                            <div class="ficha-item">
+                                <h4>🛠️ Tipo de conservación aplicable</h4>
+                                <p>Manejo y prevención: reducir vertidos y residuos; proteger las riberas; monitorear periódicamente la calidad del agua; conservar hábitats; promover pesca responsable y acuerdos comunitarios. La restauración de zonas degradadas debe definirse con orientación técnica del MARN.</p>
+                            </div>
+                            
+                            <div class="ficha-item">
+                                <h4>🤝 Actores involucrados</h4>
+                                <p>MARN; Alcaldía de San Miguel Centro y municipalidades de los territorios vecinos; comunidades ribereñas; pescadores; productores; organizaciones ambientales; centros educativos; visitantes y prestadores de servicios turísticos.</p>
+                            </div>
+
+                            <div class="ficha-item">
+                                <h4>🧭 Información de campo (dato proveniente del trabajo de campo)</h4>
+                                <p>En la visita realizada el viernes 11 de diciembre de 2026 a las 9:40 a. m. se conversó con Juan Martínez, pescador de la zona (quien otorgó consentimiento verbal para usar su nombre), quien señaló que la laguna es el sustento económico de numerosas familias y advirtió sobre la acumulación de basura en orillas y aguas, proponiendo jornadas de limpieza y educación ambiental para habitantes y turistas.</p>
+                            </div>
+                        </div>
+
+                        <div class="ficha-links">
+                            <h4>📚 Fuentes (Formato APA)</h4>
+                            <p class="apa-text">
+                                Arévalo Villalta, R. M., Márquez Pineda, E. L., &amp; Mejía Rodríguez, D. L. (2025). <em>Calidad microbiológica del agua de la Laguna de Olomega</em> [Trabajo académico, Universidad de El Salvador]. Repositorio Institucional de la Universidad de El Salvador. 
+                                <a href="https://repositorio.ues.edu.sv/items/2d78e773-3b7c-456c-8462-90e1d79c2675" target="_blank" rel="noopener noreferrer" class="apa-link">https://repositorio.ues.edu.sv/items/2d78e773-3b7c-456c-8462-90e1d79c2675</a>
+                            </p>
+                            <p class="apa-text">
+                                Bermúdez de Diaz, F. E., &amp; Canales, V. C. (2022). Contaminación hídrica de la laguna de Olomega. <em>Revista Salud y Desarrollo</em>, <em>6</em>(1), 89–101. 
+                                <a href="https://doi.org/10.55717/SNHX5426" target="_blank" rel="noopener noreferrer" class="apa-link">https://doi.org/10.55717/SNHX5426</a>
+                            </p>
+                            <p class="apa-text">
+                                Brito, D. (2006, 27 de diciembre). <em>Laguna de Olomega</em> [Fotografía]. Wikimedia Commons. 
+                                <a href="https://commons.wikimedia.org/wiki/File:Laguna_de_olomega.jpg" target="_blank" rel="noopener noreferrer" class="apa-link">https://commons.wikimedia.org/wiki/File:Laguna_de_olomega.jpg</a>
+                            </p>
+                            <p class="apa-text">
+                                El Salvador. Asamblea Legislativa. (2005, 15 de febrero). <em>Ley de Áreas Naturales Protegidas</em> (Decreto Legislativo n.º 579). <em>Diario Oficial</em>, tomo 366. 
+                                <a href="https://enlinea.defensoria.gob.sv/Areas/Viajero/Content/documentos/LANP.pdf" target="_blank" rel="noopener noreferrer" class="apa-link">https://enlinea.defensoria.gob.sv/Areas/Viajero/Content/documentos/LANP.pdf</a>
+                            </p>
+                            <p class="apa-text">
+                                Ministerio de Medio Ambiente y Recursos Naturales. (2019). <em>Plan de manejo del humedal sitio Ramsar Laguna de Olomega</em>. 
+                                <a href="https://cidoc.ambiente.gob.sv/documento/plan-de-manejo-del-humedal-sitio-ramsar-laguna-de-olomega/" target="_blank" rel="noopener noreferrer" class="apa-link">https://cidoc.ambiente.gob.sv/documento/plan-de-manejo-del-humedal-sitio-ramsar-laguna-de-olomega/</a>
+                            </p>
+                            <p class="apa-text">
+                                Secretaría de la Convención de Ramsar. (2021). <em>Ficha Informativa Ramsar para el Sitio núm. 1899: Laguna de Olomega, El Salvador</em> (publicada el 22 de octubre de 2021). 
+                                <a href="https://rsis.ramsar.org/RISapp/files/RISrep/SV1899RIS_2110_es.pdf" target="_blank" rel="noopener noreferrer" class="apa-link">https://rsis.ramsar.org/RISapp/files/RISrep/SV1899RIS_2110_es.pdf</a>
+                            </p>
+                        </div>
                     </div>
                 </div>
             </div>
 
-            <!-- Ficha Olomega -->
-            <div class="card">
-                <figure class="foto-ficha">
-                    <!-- Nombres corregidos según tu carpeta -->
-                    <img src="assets/img/Laguna_de_olomega.jpg" onerror="this.onerror=null;this.src='https://commons.wikimedia.org/wiki/Special:FilePath/Laguna_de_olomega.jpg?width=1000';" alt="Laguna de Olomega" class="foto-img" loading="lazy">
-                    <figcaption>Foto oficial. Crédito: Brito, D. (2006, 27 de diciembre). Wikimedia Commons, licencia CC BY-SA 2.0.</figcaption>
-                </figure>
-                <div class="card-body">
-                    <h3>Laguna de Olomega</h3>
-                    <p class="subtitle">popularmente conocida como: «Laguna de Olomega»</p>
-                    <p class="subtitle">Sitio Ramsar n.º 1899</p>
-                    
-                    <div class="ficha-content">
-                        <div class="ficha-item">
-                            <h4>📌 Tipo</h4>
-                            <p>Natural; humedal de agua dulce con espejo de agua, comunidades acuáticas y áreas de pantano herbáceo.</p>
-                        </div>
-                        
-                        <div class="ficha-item">
-                            <h4>🛡️ Categoría o figura de protección</h4>
-                            <p>Humedal de Importancia Internacional incluido en la Lista Ramsar el 2 de febrero de 2010. La ficha de Ramsar registra 7,556.8 hectáreas. La designación Ramsar no equivale automáticamente a que toda el área sea un Área Natural Protegida nacional.</p>
-                        </div>
-                        
-                        <div class="ficha-item">
-                            <h4>📍 Ubicación</h4>
-                            <p>Oriente de El Salvador, entre los departamentos de San Miguel y La Unión. La ficha Ramsar señala como centros poblacionales cercanos San Miguel y Chirilagua, en San Miguel, y El Carmen, en La Unión. Con la reorganización municipal, los antiguos municipios de San Miguel y Chirilagua son distritos del municipio de San Miguel Centro.</p>
-                        </div>
-                        
-                        <div class="ficha-item">
-                            <h4>📖 Descripción</h4>
-                            <p>Es el mayor cuerpo natural de agua dulce de la región oriental de El Salvador. Su humedal comprende espejo de agua, islas, vegetación acuática, pantanos herbáceos y pastizales inundables conectados hidrológicamente con la cuenca del río Grande de San Miguel, presentando variaciones estacionales en su nivel hídrico (Secretaría de la Convención de Ramsar, 2021).</p>
-                        </div>
-                        
-                        <div class="ficha-item">
-                            <h4>✨ Valor patrimonial</h4>
-                            <p>Posee valor ecológico por los hábitats y especies que sostiene; valor científico para el estudio de humedales y calidad del agua; valor económico por la pesca y otras actividades locales; y valor social y cultural por los conocimientos y prácticas de las comunidades ribereñas.</p>
-                        </div>
-                        
-                        <div class="ficha-item">
-                            <h4>⚠️ Estado de conservación y amenazas</h4>
-                            <p>La ficha Ramsar identifica contaminación del agua por desechos orgánicos e inorgánicos y agroquímicos, y señala que las aguas residuales domésticas se descargaban directamente al humedal (Secretaría de la Convención de Ramsar, 2021). Un estudio publicado en 2022 reportó alteraciones físico-químicas y presencia de coliformes, incluida E. coli (Bermúdez de Diaz &amp; Canales, 2022). Un trabajo académico de la UES depositado en 2025 resume además presiones como aguas residuales sin tratamiento, deforestación, ganadería, quemas agrícolas y especies invasoras (Arévalo Villalta et al., 2025). Estas son amenazas documentadas por las fuentes citadas; el estado puntual del sector que visite el equipo debe verificarse en campo.</p>
-                        </div>
-
-                        <div class="ficha-item">
-                            <h4>🛠️ Tipo de conservación aplicable</h4>
-                            <p>Manejo y prevención: reducir vertidos y residuos; proteger las riberas; monitorear periódicamente la calidad del agua; conservar hábitats; promover pesca responsable y acuerdos comunitarios. La restauración de zonas degradadas debe definirse con orientación técnica del MARN.</p>
-                        </div>
-                        
-                        <div class="ficha-item">
-                            <h4>🤝 Actores involucrados</h4>
-                            <p>MARN; Alcaldía de San Miguel Centro y municipalidades de los territorios vecinos; comunidades ribereñas; pescadores; productores; organizaciones ambientales; centros educativos; visitantes y prestadores de servicios turísticos.</p>
-                        </div>
-
-                        <div class="ficha-item">
-                            <h4>🧭 Información de campo (dato proveniente del trabajo de campo)</h4>
-                            <p>En la visita realizada en diciembre de 2026 se conversó con Juan Martínez, pescador de la zona (quien autorizó el uso de su nombre), quien señaló que la laguna es el sustento económico de numerosas familias y advirtió sobre la acumulación de basura en orillas y aguas, proponiendo jornadas de limpieza y educación ambiental para habitantes y turistas.</p>
-                        </div>
-                    </div>
-
-                    <!-- FORMATO APA -->
-                    <div class="ficha-links">
-                        <h4>📚 Fuentes (Formato APA)</h4>
-                        <p class="apa-text">
-                            Arévalo Villalta, R. M., Márquez Pineda, E. L., &amp; Mejía Rodríguez, D. L. (2025). <em>Calidad microbiológica del agua de la Laguna de Olomega</em> [Trabajo académico, Universidad de El Salvador]. Repositorio Institucional de la Universidad de El Salvador. 
-                            <a href="https://repositorio.ues.edu.sv/items/2d78e773-3b7c-456c-8462-90e1d79c2675" target="_blank" rel="noopener noreferrer" class="apa-link">https://repositorio.ues.edu.sv/items/2d78e773-3b7c-456c-8462-90e1d79c2675</a>
-                        </p>
-                        <p class="apa-text">
-                            Bermúdez de Diaz, F. E., &amp; Canales, V. C. (2022). Contaminación hídrica de la laguna de Olomega. <em>Revista Salud y Desarrollo</em>, <em>6</em>(1), 89–101. 
-                            <a href="https://doi.org/10.55717/SNHX5426" target="_blank" rel="noopener noreferrer" class="apa-link">https://doi.org/10.55717/SNHX5426</a>
-                        </p>
-                        <p class="apa-text">
-                            Brito, D. (2006, 27 de diciembre). <em>Laguna de Olomega</em> [Fotografía]. Wikimedia Commons. 
-                            <a href="https://commons.wikimedia.org/wiki/File:Laguna_de_olomega.jpg" target="_blank" rel="noopener noreferrer" class="apa-link">https://commons.wikimedia.org/wiki/File:Laguna_de_olomega.jpg</a>
-                        </p>
-                        <p class="apa-text">
-                            El Salvador, Asamblea Legislativa. (2005, 15 de febrero). <em>Ley de Áreas Naturales Protegidas</em> (Decreto Legislativo n.º 579). <em>Diario Oficial</em>, tomo 366. 
-                            <a href="https://enlinea.defensoria.gob.sv/Areas/Viajero/Content/documentos/LANP.pdf" target="_blank" rel="noopener noreferrer" class="apa-link">https://enlinea.defensoria.gob.sv/Areas/Viajero/Content/documentos/LANP.pdf</a>
-                        </p>
-                        <p class="apa-text">
-                            Ministerio de Medio Ambiente y Recursos Naturales. (2019). <em>Plan de manejo del humedal sitio Ramsar Laguna de Olomega</em>. 
-                            <a href="https://cidoc.ambiente.gob.sv/documento/plan-de-manejo-del-humedal-sitio-ramsar-laguna-de-olomega/" target="_blank" rel="noopener noreferrer" class="apa-link">https://cidoc.ambiente.gob.sv/documento/plan-de-manejo-del-humedal-sitio-ramsar-laguna-de-olomega/</a>
-                        </p>
-                        <p class="apa-text">
-                            Secretaría de la Convención de Ramsar. (2021). <em>Ficha Informativa Ramsar para el Sitio núm. 1899: Laguna de Olomega, El Salvador</em> (publicada el 22 de octubre de 2021). 
-                            <a href="https://rsis.ramsar.org/RISapp/files/RISrep/SV1899RIS_2110_es.pdf" target="_blank" rel="noopener noreferrer" class="apa-link">https://rsis.ramsar.org/RISapp/files/RISrep/SV1899RIS_2110_es.pdf</a>
-                        </p>
-                    </div>
-                </div>
+            <!-- Diagrama de estructura de la ficha -->
+            <div class="diagrama-box">
+                <h3>Estructura de la Ficha Técnica (Diagrama Entidad-Relación)</h3>
+                <p>Modelo de organización de los campos de cada ficha patrimonial y su vinculación con imágenes, fuentes APA, actores, registros de campo y acciones de conservación.</p>
+                <img src="assets/img/diagram.png" alt="Diagrama entidad-relación de la estructura de las fichas técnicas patrimoniales" class="diagrama-img" loading="lazy">
             </div>
 
-        </div> <!-- CIERRE CORRECTO DEL GRID-FICHAS -->
-
-        <!-- VISOR DEL PDF DE FICHAS TÉCNICAS (Movido dentro del container) -->
-        <div class="pdf-viewer-container">
-            <h3>Documento Completo: Fichas Técnicas</h3>
-            <iframe src="assets/pdf/fichas.pdf" class="pdf-iframe" title="PDF de las Fichas Técnicas"></iframe>
-            <a href="assets/pdf/fichas.pdf" download="fichas.pdf" class="btn-download">📥 Descargar PDF de Fichas Técnicas</a>
+            <!-- VISOR DEL PDF DE FICHAS TÉCNICAS -->
+            <div class="pdf-viewer-container">
+                <h3>Documento Completo: Fichas Técnicas</h3>
+                <iframe src="assets/pdf/fichas.pdf" class="pdf-iframe" title="PDF de las Fichas Técnicas"></iframe>
+                <a href="assets/pdf/fichas.pdf" download="fichas.pdf" class="btn-download">📥 Descargar PDF de Fichas Técnicas</a>
+            </div>
         </div>
-
-    </div> <!-- CIERRE CORRECTO DEL CONTAINER -->
-</section>
+    </section>
 
     <!-- Etapa 3: Trabajo de Campo -->
     <section id="campo" class="section page-section">
         <div class="container">
             <h2 class="section-title">Etapa 3: Trabajo de Campo</h2>
 
+            <!-- FUENTE PRIMARIA 1: CAPILLA -->
+            <div class="campo-bloque">
+                <h3 class="campo-titulo">Fuente primaria 1: Visita a la Capilla de la Medalla Milagrosa</h3>
+                <div class="registro-campo">
+                    <h4>📋 Registro de la visita</h4>
+                    <table class="registro-tabla">
+                        <tr><th>Fecha y hora reales</th><td>Martes 8 de diciembre de 2026, 11:30 a. m.</td></tr>
+                        <tr><th>Lugar y municipio</th><td>Capilla de la Medalla Milagrosa, San Miguel Centro</td></tr>
+                        <tr><th>Persona o institución</th><td>Persona conocedora de la historia de la capilla (testimonio anónimo)</td></tr>
+                        <tr><th>Tipo de fuente</th><td>Visita con observación directa del exterior del inmueble y conversación con una persona conocedora</td></tr>
+                        <tr><th>Permiso / consentimiento</th><td>Consentimiento verbal informado para utilizar sus respuestas de forma anónima; <strong>no concedió autorización</strong> para fotografiar, grabar ni publicar su nombre.</td></tr>
+                    </table>
+                    <p class="registro-sub">Hallazgos:</p>
+                    <ol class="hallazgos"><li>La capilla posee importancia religiosa y cultural para la comunidad.</li><li>Su arquitectura constituye un elemento de identidad patrimonial.</li><li>La educación patrimonial puede contribuir a que las nuevas generaciones conozcan su historia.</li><li>El mantenimiento y la participación comunitaria son importantes para su conservación.</li></ol>
+                    <p class="registro-sub">Qué proviene directamente del campo:</p>
+                    <p class="campo-dato"><strong>Observación directa y testimonio:</strong> la verificación exterior de la fachada neogótica y su entorno (8 de diciembre de 2026, 11:30 a. m.) y las respuestas 1 a 5 del diario de campo provienen directamente del trabajo de campo (testimonio anónimo de la persona entrevistada). Los datos históricos y legales (inicio en 1904, declaratoria de 1987 y Escudo Azul) proceden de las fuentes secundarias citadas en la ficha técnica.</p>
+                </div>
 
-           <!-- ============ FUENTE PRIMARIA 1: CAPILLA ============ -->
-<div class="campo-bloque">
-    <h3 class="campo-titulo">Fuente primaria 1: Visita a la Capilla de la Medalla Milagrosa</h3>
+                <div class="registro-campo">
+                    <h4>📓 Diario de campo: conversación con persona anónima</h4>
+                    <div class="qa"><p class="qa-q">1. ¿Qué importancia tiene la Capilla de la Medalla Milagrosa para la comunidad de San Miguel?</p><p class="qa-a"><strong>Persona anónima:</strong> La capilla representa un espacio de importancia religiosa y cultural para la comunidad. Además de ser un lugar destinado a las actividades de fe, forma parte de los espacios que conservan parte de la historia y las tradiciones religiosas de la ciudad.</p></div><div class="qa"><p class="qa-q">2. ¿Conoce algún acontecimiento importante relacionado con la historia de esta capilla?</p><p class="qa-a"><strong>Persona anónima:</strong> Se reconoce como un inmueble con valor histórico y religioso. Su trayectoria está vinculada al desarrollo de las expresiones de fe de la población y a las actividades de la comunidad católica. Para conocer fechas y acontecimientos específicos sería necesario consultar los registros históricos de la institución religiosa.</p></div><div class="qa"><p class="qa-q">3. ¿Qué características de la construcción considera importantes conservar?</p><p class="qa-a"><strong>Persona anónima:</strong> Es importante conservar su fachada, sus elementos arquitectónicos, los detalles decorativos y las características originales del inmueble. Estos elementos permiten reconocer su identidad y diferenciarlo de construcciones más recientes.</p></div><div class="qa"><p class="qa-q">4. ¿Considera que las nuevas generaciones conocen la importancia histórica de esta capilla?</p><p class="qa-a"><strong>Persona anónima:</strong> No todas las personas conocen su historia. Por eso sería positivo desarrollar actividades educativas, visitas guiadas y proyectos escolares que permitan a los jóvenes conocer y valorar los espacios históricos del municipio.</p></div><div class="qa"><p class="qa-q">5. ¿Qué acciones considera necesarias para proteger este patrimonio cultural?</p><p class="qa-a"><strong>Persona anónima:</strong> Es importante mantener limpio el entorno, evitar daños en la estructura, respetar las instalaciones y promover actividades de concientización. También la participación de las instituciones para su conservación.</p></div>
+                </div>
 
-    <div class="registro-campo">
-        <h4>📋 Registro de la visita</h4>
-        <table class="registro-tabla">
-            <tr><th>Fecha</th><td>Martes 8 de diciembre de 2026</td></tr>
-            <tr><th>Lugar y municipio</th><td>Capilla de la Medalla Milagrosa, San Miguel Centro</td></tr>
-            <tr><th>Persona o institución</th><td>Persona conocedora de la historia de la capilla (anónima)</td></tr>
-            <tr><th>Tipo de fuente</th><td>Visita con observación del exterior del inmueble y conversación con una persona conocedora</td></tr>
-            <tr><th>Permiso</th><td>Se solicitó autorización para grabar, fotografiar y usar el nombre de la persona, y <strong>no fue concedida</strong>. Por eso su testimonio es anónimo y no se publican fotografías ni grabaciones suyas.</td></tr>
-        </table>
-        <p class="registro-sub">Hallazgos:</p>
-        <ol class="hallazgos"><li>La capilla posee importancia religiosa y cultural para la comunidad.</li><li>Su arquitectura constituye un elemento de identidad patrimonial.</li><li>La educación patrimonial puede contribuir a que las nuevas generaciones conozcan su historia.</li><li>El mantenimiento y la participación comunitaria son importantes para su conservación.</li></ol>
-        <p class="registro-sub">Qué proviene directamente del campo:</p>
-        <p class="campo-dato"><strong>Testimonio:</strong> las respuestas del diario de campo son de la persona conversada. </p>
-     
-    </div>
+                <div class="registro-campo registro-evidencia">
+                    <h4>📷 Evidencia adjunta</h4>
+                    <div class="galeria-campo">
+                        <figure class="foto-campo">
+                            <a href="assets/img/grupal-capilla.jpeg" target="_blank"><img src="assets/img/grupal-capilla.jpeg" alt="Integrantes del equipo frente a la Capilla de la Medalla Milagrosa" loading="lazy"></a>
+                            <figcaption>Fotografía propia del equipo frente a la capilla.</figcaption>
+                        </figure>
+                        <figure class="foto-campo">
+                            <a href="assets/img/capillanota1.jpeg" target="_blank"><img src="assets/img/capillanota1.jpeg" alt="Notas de campo manuscritas, respuestas 1 a 4, Capilla" loading="lazy"></a>
+                            <figcaption>Notas de campo manuscritas (respuestas 1 a 4).</figcaption>
+                        </figure>
+                        <figure class="foto-campo">
+                            <a href="assets/img/capillanota2.jpeg" target="_blank"><img src="assets/img/capillanota2.jpeg" alt="Notas de campo manuscritas, respuesta 5, Capilla" loading="lazy"></a>
+                            <figcaption>Notas de campo manuscritas (respuesta 5).</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
 
-    <div class="registro-campo">
-        <h4>📓 Diario de campo: conversación con persona anónima</h4>
-        <div class="qa"><p class="qa-q">1. ¿Qué importancia tiene la Capilla de la Medalla Milagrosa para la comunidad de San Miguel?</p><p class="qa-a"><strong>Persona anónima:</strong> La capilla representa un espacio de importancia religiosa y cultural para la comunidad. Además de ser un lugar destinado a las actividades de fe, forma parte de los espacios que conservan parte de la historia y las tradiciones religiosas de la ciudad.</p></div><div class="qa"><p class="qa-q">2. ¿Conoce algún acontecimiento importante relacionado con la historia de esta capilla?</p><p class="qa-a"><strong>Persona anónima:</strong> Se reconoce como un inmueble con valor histórico y religioso. Su trayectoria está vinculada al desarrollo de las expresiones de fe de la población y a las actividades de la comunidad católica. Para conocer fechas y acontecimientos específicos sería necesario consultar los registros históricos de la institución religiosa.</p></div><div class="qa"><p class="qa-q">3. ¿Qué características de la construcción considera importantes conservar?</p><p class="qa-a"><strong>Persona anónima:</strong> Es importante conservar su fachada, sus elementos arquitectónicos, los detalles decorativos y las características originales del inmueble. Estos elementos permiten reconocer su identidad y diferenciarlo de construcciones más recientes.</p></div><div class="qa"><p class="qa-q">4. ¿Considera que las nuevas generaciones conocen la importancia histórica de esta capilla?</p><p class="qa-a"><strong>Persona anónima:</strong> No todas las personas conocen su historia. Por eso sería positivo desarrollar actividades educativas, visitas guiadas y proyectos escolares que permitan a los jóvenes conocer y valorar los espacios históricos del municipio.</p></div><div class="qa"><p class="qa-q">5. ¿Qué acciones considera necesarias para proteger este patrimonio cultural?</p><p class="qa-a"><strong>Persona anónima:</strong> Es importante mantener limpio el entorno, evitar daños en la estructura, respetar las instalaciones y promover actividades de concientización. También la participación de las instituciones para su conservación.</p></div>
-    </div>
+            <!-- FUENTE PRIMARIA 2: LAGUNA -->
+            <div class="campo-bloque">
+                <h3 class="campo-titulo">Fuente primaria 2: Visita a la Laguna de Olomega</h3>
+                <div class="registro-campo">
+                    <h4>📋 Registro de la visita</h4>
+                    <table class="registro-tabla">
+                        <tr><th>Fecha y hora reales</th><td>Viernes 11 de diciembre de 2026, 9:40 a. m.</td></tr>
+                        <tr><th>Lugar y municipio</th><td>Laguna de Olomega, San Miguel Centro</td></tr>
+                        <tr><th>Persona o institución</th><td>Juan Martínez, pescador de la zona</td></tr>
+                        <tr><th>Tipo de fuente</th><td>Visita, observación directa del sector y conversación con un pescador de la zona</td></tr>
+                        <tr><th>Permiso / consentimiento</th><td>Consentimiento verbal informado para utilizar sus respuestas y <strong>publicar su nombre (Juan Martínez)</strong>; no autorizó fotografías ni grabaciones suyas.</td></tr>
+                    </table>
+                    <p class="registro-sub">Hallazgos:</p>
+                    <ol class="hallazgos"><li>La laguna representa un recurso natural importante para las comunidades cercanas.</li><li>El humedal tiene relevancia ambiental por su biodiversidad.</li><li>Las actividades humanas pueden representar desafíos para su conservación.</li><li>La educación ambiental y la participación comunitaria pueden contribuir a su protección.</li></ol>
+                    <p class="registro-sub">Qué proviene directamente del campo:</p>
+                    <p class="campo-dato"><strong>Observación directa y testimonio:</strong> la observación del sector visitado (11 de diciembre de 2026, 9:40 a. m.) y las respuestas 1 a 5 del diario de campo (abajo) corresponden al pescador Juan Martínez desde su experiencia cotidiana. Son su percepción, no mediciones técnicas de calidad del agua. Los datos técnicos de la laguna (Sitio Ramsar n.º 1899, extensión y amenazas documentadas) provienen de fuentes secundarias citadas en la ficha técnica.</p>
+                </div>
 
-    <div class="registro-campo registro-evidencia">
-        <h4>📷 Evidencia adjunta</h4>
-        <div class="galeria-campo">
-            <figure class="foto-campo">
-                <a href="assets/img/grupal-capilla.jpeg" target="_blank"><img src="assets/img/grupal-capilla.jpeg" alt="Integrantes del equipo frente a la Capilla de la Medalla Milagrosa" loading="lazy"></a>
-                <figcaption>Fotografía propia del equipo frente a la capilla.</figcaption>
-            </figure>
-            <figure class="foto-campo">
-                <a href="assets/img/capillanota1.jpeg" target="_blank"><img src="assets/img/capillanota1.jpeg" alt="Notas de campo manuscritas, respuestas 1 a 4, Capilla" loading="lazy"></a>
-                <figcaption>Notas de campo manuscritas (respuestas 1 a 4).</figcaption>
-            </figure>
-            <figure class="foto-campo">
-                <a href="assets/img/capillanota2.jpeg" target="_blank"><img src="assets/img/capillanota2.jpeg" alt="Notas de campo manuscritas, respuesta 5, Capilla" loading="lazy"></a>
-                <figcaption>Notas de campo manuscritas (respuesta 5).</figcaption>
-            </figure>
-        </div>
-    </div>
-</div>
+                <div class="registro-campo">
+                    <h4>📓 Diario de campo: conversación con Juan Martínez, pescador</h4>
+                    <div class="qa"><p class="qa-q">1. ¿Qué importancia tiene la Laguna de Olomega para las comunidades cercanas?</p><p class="qa-a"><strong>Juan Martínez:</strong> Esta laguna es muy importante para nosotros, porque de ella dependemos muchas familias. En mi caso, la pesca ha sido una forma de ganarme la vida y llevar el sustento a mi hogar. También es un lugar que tiene mucha riqueza natural y que forma parte de nuestra comunidad. Para nosotros no es solamente una laguna, es parte de nuestra vida.</p></div><div class="qa"><p class="qa-q">2. ¿Qué actividades realizan las personas de las comunidades alrededor de la laguna?</p><p class="qa-a"><strong>Juan Martínez:</strong> La mayoría de las personas se dedican a la pesca, algunos salen desde temprano a buscar pescado para venderlo y otros lo utilizan para el consumo de sus familias. También hay personas que tienen pequeños negocios, venden comida o trabajan en actividades relacionadas con el turismo. La laguna nos da oportunidades para trabajar y salir adelante.</p></div><div class="qa"><p class="qa-q">3. ¿Qué problemas ambientales considera que afectan a la laguna?</p><p class="qa-a"><strong>Juan Martínez:</strong> Uno de los problemas que más nos preocupa es la basura que algunas personas tiran en la laguna o en sus alrededores. También hay situaciones que afectan el agua y perjudican a los peces. Nosotros, que pasamos bastante tiempo pescando, podemos notar cuando las condiciones de la laguna no son las mismas. Si no la cuidamos, con el tiempo puede llegar a ser más difícil vivir de la pesca.</p></div><div class="qa"><p class="qa-q">4. ¿Considera importante proteger las especies de animales y plantas que habitan en la laguna? ¿Por qué?</p><p class="qa-a"><strong>Juan Martínez:</strong> Claro que sí, porque todos los animales y las plantas tienen su importancia. Aquí hay peces, aves y otras especies que forman parte de la naturaleza de este lugar. Si las especies desaparecen, también se afecta la pesca y el ambiente. Nosotros necesitamos que la laguna se mantenga saludable, porque de ella dependen muchas familias.</p></div><div class="qa"><p class="qa-q">5. ¿Qué acciones podrían realizar los habitantes y visitantes para contribuir a su conservación?</p><p class="qa-a"><strong>Juan Martínez:</strong> Yo pienso que lo primero es no tirar basura al agua ni dejarla en las orillas. También hay que respetar los peces y las demás especies, no contaminar y enseñarles a los niños a cuidar la laguna. Sería bueno que se organizaran más jornadas de limpieza y que las personas que vienen de visita también colaboren. Porque cuidar la laguna es responsabilidad de todos, no solamente de quienes vivimos aquí.</p></div>
+                </div>
 
-<!-- ============ FUENTE PRIMARIA 2: LAGUNA ============ -->
-<div class="campo-bloque">
-    <h3 class="campo-titulo">Fuente primaria 2: Visita a la Laguna de Olomega</h3>
+                <div class="registro-campo registro-evidencia">
+                    <h4>📷 Evidencia adjunta</h4>
+                    <div class="galeria-campo">
+                        <figure class="foto-campo">
+                            <a href="assets/img/grupal-lago.jpeg" target="_blank"><img src="assets/img/grupal-lago.jpeg" alt="Integrantes del equipo en la Laguna de Olomega" loading="lazy"></a>
+                            <figcaption>Fotografía propia del equipo en la Laguna de Olomega.</figcaption>
+                        </figure>
+                        <figure class="foto-campo">
+                            <a href="assets/img/lagonota1.jpeg" target="_blank"><img src="assets/img/lagonota1.jpeg" alt="Notas de campo manuscritas, respuestas 1 a 4, Laguna de Olomega" loading="lazy"></a>
+                            <figcaption>Notas de campo manuscritas (respuestas 1 a 4).</figcaption>
+                        </figure>
+                        <figure class="foto-campo">
+                            <a href="assets/img/lagonota2.jpeg" target="_blank"><img src="assets/img/lagonota2.jpeg" alt="Notas de campo manuscritas, respuesta 5, Laguna de Olomega" loading="lazy"></a>
+                            <figcaption>Notas de campo manuscritas (respuesta 5).</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
 
-    <div class="registro-campo">
-        <h4>📋 Registro de la visita</h4>
-        <table class="registro-tabla">
-            <tr><th>Fecha</th><td>Viernes 12 de diciembre 2026</td></tr>
-            <tr><th>Lugar y municipio</th><td>Laguna de Olomega, San Miguel Centro</td></tr>
-            <tr><th>Persona o institución</th><td>Juan Martínez, pescador de la zona</td></tr>
-            <tr><th>Tipo de fuente</th><td>Visita y conversación con un pescador de la zona</td></tr>
-            <tr><th>Permiso</th><td>Se solicitó autorización: la persona <strong>permitió usar su nombre</strong>, pero no autorizó fotografías ni grabaciones suyas.</td></tr>
-        </table>
-        <p class="registro-sub">Hallazgos:</p>
-        <ol class="hallazgos"><li>La laguna representa un recurso natural importante para las comunidades cercanas.</li><li>El humedal tiene relevancia ambiental por su biodiversidad.</li><li>Las actividades humanas pueden representar desafíos para su conservación.</li><li>La educación ambiental y la participación comunitaria pueden contribuir a su protección.</li></ol>
-        <p class="registro-sub">Qué proviene directamente del campo:</p>
-        <p class="campo-dato"><strong>Testimonio:</strong> las respuestas del diario de campo (abajo) son del pescador Juan Martínez, desde su experiencia. Son su percepción, no mediciones de calidad del agua. Los datos técnicos de la laguna (Sitio Ramsar n.º 1899, extensión, amenazas documentadas) provienen de fuentes secundarias citadas en la ficha técnica.</p>
-    </div>
-
-    <div class="registro-campo">
-        <h4>📓 Diario de campo: conversación con Juan Martínez, pescador</h4>
-        <div class="qa"><p class="qa-q">1. ¿Qué importancia tiene la Laguna de Olomega para las comunidades cercanas?</p><p class="qa-a"><strong>Juan Martínez:</strong> Esta laguna es muy importante para nosotros, porque de ella dependemos muchas familias. En mi caso, la pesca ha sido una forma de ganarme la vida y llevar el sustento a mi hogar. También es un lugar que tiene mucha riqueza natural y que forma parte de nuestra comunidad. Para nosotros no es solamente una laguna, es parte de nuestra vida.</p></div><div class="qa"><p class="qa-q">2. ¿Qué actividades realizan las personas de las comunidades alrededor de la laguna?</p><p class="qa-a"><strong>Juan Martínez:</strong> La mayoría de las personas se dedican a la pesca, algunos salen desde temprano a buscar pescado para venderlo y otros lo utilizan para el consumo de sus familias. También hay personas que tienen pequeños negocios, venden comida o trabajan en actividades relacionadas con el turismo. La laguna nos da oportunidades para trabajar y salir adelante.</p></div><div class="qa"><p class="qa-q">3. ¿Qué problemas ambientales considera que afectan a la laguna?</p><p class="qa-a"><strong>Juan Martínez:</strong> Uno de los problemas que más nos preocupa es la basura que algunas personas tiran en la laguna o en sus alrededores. También hay situaciones que afectan el agua y perjudican a los peces. Nosotros, que pasamos bastante tiempo pescando, podemos notar cuando las condiciones de la laguna no son las mismas. Si no la cuidamos, con el tiempo puede llegar a ser más difícil vivir de la pesca.</p></div><div class="qa"><p class="qa-q">4. ¿Considera importante proteger las especies de animales y plantas que habitan en la laguna? ¿Por qué?</p><p class="qa-a"><strong>Juan Martínez:</strong> Claro que sí, porque todos los animales y las plantas tienen su importancia. Aquí hay peces, aves y otras especies que forman parte de la naturaleza de este lugar. Si las especies desaparecen, también se afecta la pesca y el ambiente. Nosotros necesitamos que la laguna se mantenga saludable, porque de ella dependen muchas familias.</p></div><div class="qa"><p class="qa-q">5. ¿Qué acciones podrían realizar los habitantes y visitantes para contribuir a su conservación?</p><p class="qa-a"><strong>Juan Martínez:</strong> Yo pienso que lo primero es no tirar basura al agua ni dejarla en las orillas. También hay que respetar los peces y las demás especies, no contaminar y enseñarles a los niños a cuidar la laguna. Sería bueno que se organizaran más jornadas de limpieza y que las personas que vienen de visita también colaboren. Porque cuidar la laguna es responsabilidad de todos, no solamente de quienes vivimos aquí.</p></div>
-    </div>
-
-    <div class="registro-campo registro-evidencia">
-        <h4>📷 Evidencia adjunta</h4>
-        <div class="galeria-campo">
-            <figure class="foto-campo">
-                <a href="assets/img/grupal-lago.jpeg" target="_blank"><img src="assets/img/grupal-lago.jpeg" alt="Integrantes del equipo en la Laguna de Olomega" loading="lazy"></a>
-                <figcaption>Fotografía propia del equipo en la Laguna de Olomega.</figcaption>
-            </figure>
-            <figure class="foto-campo">
-                <a href="assets/img/lagonota1.jpeg" target="_blank"><img src="assets/img/lagonota1.jpeg" alt="Notas de campo manuscritas, respuestas 1 a 4, Laguna de Olomega" loading="lazy"></a>
-                <figcaption>Notas de campo manuscritas (respuestas 1 a 4).</figcaption>
-            </figure>
-            <figure class="foto-campo">
-                <a href="assets/img/lagonota2.jpeg" target="_blank"><img src="assets/img/lagonota2.jpeg" alt="Notas de campo manuscritas, respuesta 5, Laguna de Olomega" loading="lazy"></a>
-                <figcaption>Notas de campo manuscritas (respuesta 5).</figcaption>
-            </figure>
-        </div>
-    </div>
-</div>
-
-            <!-- VISOR DEL PDF DE LA BITÁCORA INTEGRADO AQUÍ -->
+            <!-- VISOR DEL PDF DE LA BITÁCORA -->
             <div class="pdf-viewer-container" style="margin-top: 2rem;">
                 <h3>Documento Completo: Bitácora de Campo</h3>
                 <iframe src="assets/pdf/bitacora.pdf" class="pdf-iframe" title="PDF de la Bitácora de Campo"></iframe>
                 <a href="assets/pdf/bitacora.pdf" download="bitacora.pdf" class="btn-download">📥 Descargar PDF de Bitácora</a>
             </div>
-
         </div>
     </section>
 
-       <!-- Etapa 5: Análisis Sociológico -->
+    <!-- Etapa 5: Análisis Sociológico -->
     <section id="analisis" class="section bg-light page-section">
         <div class="container">
             <h2 class="section-title">Etapa 5: Análisis Sociológico Individual</h2>
@@ -421,7 +432,6 @@
     <section id="conservacion" class="section page-section">
         <div class="container">
             <h2 class="section-title">Etapa 4: ¿Cómo contribuir a la conservación?</h2>
-            
             <div class="grid-fichas">
                 <div class="card" style="padding: 1.5rem;">
                     <h3 style="color: var(--primary-color); margin-bottom: 1rem;">Para la Capilla de la Medalla Milagrosa</h3>
@@ -452,33 +462,35 @@
             <div style="background: white; padding: 2rem; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">
                 <h4><strong>Referencias Bibliográficas (APA)</strong></h4>
                 <ul style="margin-bottom: 1.5rem; line-height: 1.8; font-size: 0.9rem;">
-                    <li>elsalvador.com. (2024). <em>La ciudad de San Miguel cumplió 494 años de fundación.</em> https://www.elsalvador.com/h-noticias/h-nacional/san-miguel-alcaldia-municipal-de-centro-historia-salvadorena-antigua-contemporanea-moderna-historiador-/1144719/2024/</li>
-                    <li>Escenario. (2021, 2 de abril). <em>Medalla Milagrosa de San Miguel cumplió 34 años como Monumento Nacional.</em> https://escenariosv.opennemas.com/articulo/Espectaculosycultura/medalla-milagrosa-san-miguel-cumplio-34-anos-como-monumento-nacional/20210402015932004857.html</li>
-                    <li>El Salvador. Asamblea Legislativa. (1993). <em>Ley Especial de Protección al Patrimonio Cultural de El Salvador (Decreto 513).</em></li>
-                    <li>El Salvador. Asamblea Legislativa. (2005). <em>Ley de Áreas Naturales Protegidas (Decreto 579).</em></li>
-                    <li>Ministerio de Medio Ambiente y Recursos Naturales. (2019). <em>Plan de manejo del humedal sitio Ramsar Laguna de Olomega.</em></li>
-                    <li>Secretaría de la Convención de Ramsar. (2021). <em>Ficha Informativa Ramsar para el Sitio núm. 1899: Laguna de Olomega, El Salvador.</em> https://rsis.ramsar.org/RISapp/files/RISrep/SV1899RIS_2110_es.pdf</li>
-                    <li>Ministerio de Cultura de El Salvador. (2021, 26 de marzo). <em>Medalla Milagrosa de San Miguel cumplió 34 años como Monumento Nacional.</em> https://www.cultura.gob.sv/medalla-milagrosa-de-san-miguel-cumplio-34-anos-como-monumento-nacional-2/</li>
+                    <li>Arévalo Villalta, R. M., Márquez Pineda, E. L., &amp; Mejía Rodríguez, D. L. (2025). <em>Calidad microbiológica del agua de la Laguna de Olomega</em> [Trabajo académico, Universidad de El Salvador]. Repositorio Institucional de la Universidad de El Salvador. <a href="https://repositorio.ues.edu.sv/items/2d78e773-3b7c-456c-8462-90e1d79c2675" target="_blank" rel="noopener noreferrer" class="apa-link">https://repositorio.ues.edu.sv/items/2d78e773-3b7c-456c-8462-90e1d79c2675</a></li>
+                    <li>Asamblea Legislativa de la República de El Salvador. (s. f.). <em>Así será la distribución de municipios y distritos, según ley de reestructuración territorial</em>. <a href="https://asamblea.gob.sv/node/12806" target="_blank" rel="noopener noreferrer" class="apa-link">https://asamblea.gob.sv/node/12806</a></li>
+                    <li>Bermúdez de Diaz, F. E., &amp; Canales, V. C. (2022). Contaminación hídrica de la laguna de Olomega. <em>Revista Salud y Desarrollo</em>, <em>6</em>(1), 89–101. <a href="https://doi.org/10.55717/SNHX5426" target="_blank" rel="noopener noreferrer" class="apa-link">https://doi.org/10.55717/SNHX5426</a></li>
+                    <li>El Salvador. Asamblea Legislativa. (1993, 26 de mayo). <em>Ley Especial de Protección al Patrimonio Cultural de El Salvador</em> (Decreto Legislativo n.º 513). <em>Diario Oficial</em>, tomo 319. <a href="https://www.jurisprudencia.gob.sv/busqueda/showFile.php?bd=2&amp;cesta=0&amp;data=DocumentosBoveda%2FD%2F2%2F1990-1999%2F1993%2F05%2F889EC.PDF&amp;fecha=26%2F05%2F1993&amp;number=559596&amp;numero=LEY%3DESPECIAL%3DDE%3DPROTECCION%3DAL%3DPATRIMONIO%3DCULTURAL%3DDE%3DEL%3DSALVADOR&amp;singlePage=false" target="_blank" rel="noopener noreferrer" class="apa-link">https://www.jurisprudencia.gob.sv/busqueda/showFile.php?bd=2&amp;cesta=0&amp;data=DocumentosBoveda%2FD%2F2%2F1990-1999%2F1993%2F05%2F889EC.PDF</a></li>
+                    <li>El Salvador. Asamblea Legislativa. (2005, 15 de febrero). <em>Ley de Áreas Naturales Protegidas</em> (Decreto Legislativo n.º 579). <em>Diario Oficial</em>, tomo 366. <a href="https://enlinea.defensoria.gob.sv/Areas/Viajero/Content/documentos/LANP.pdf" target="_blank" rel="noopener noreferrer" class="apa-link">https://enlinea.defensoria.gob.sv/Areas/Viajero/Content/documentos/LANP.pdf</a></li>
+                    <li>elsalvador.com. (2024). <em>La ciudad de San Miguel cumplió 494 años de fundación</em>. <a href="https://www.elsalvador.com/h-noticias/h-nacional/san-miguel-alcaldia-municipal-de-centro-historia-salvadorena-antigua-contemporanea-moderna-historiador-/1144719/2024/" target="_blank" rel="noopener noreferrer" class="apa-link">https://www.elsalvador.com/h-noticias/h-nacional/san-miguel-alcaldia-municipal-de-centro-historia-salvadorena-antigua-contemporanea-moderna-historiador-/1144719/2024/</a></li>
+                    <li>Escenario. (2021, 2 de abril). <em>Medalla Milagrosa de San Miguel cumplió 34 años como Monumento Nacional</em>. <a href="https://escenariosv.opennemas.com/articulo/Espectaculosycultura/medalla-milagrosa-san-miguel-cumplio-34-anos-como-monumento-nacional/20210402015932004857.html" target="_blank" rel="noopener noreferrer" class="apa-link">https://escenariosv.opennemas.com/articulo/Espectaculosycultura/medalla-milagrosa-san-miguel-cumplio-34-anos-como-monumento-nacional/20210402015932004857.html</a></li>
+                    <li>Ministerio de Cultura de El Salvador. (2021, 26 de marzo). <em>Medalla Milagrosa de San Miguel cumplió 34 años como Monumento Nacional</em>. <a href="https://www.cultura.gob.sv/medalla-milagrosa-de-san-miguel-cumplio-34-anos-como-monumento-nacional-2/" target="_blank" rel="noopener noreferrer" class="apa-link">https://www.cultura.gob.sv/medalla-milagrosa-de-san-miguel-cumplio-34-anos-como-monumento-nacional-2/</a></li>
+                    <li>Ministerio de Medio Ambiente y Recursos Naturales. (2019). <em>Plan de manejo del humedal sitio Ramsar Laguna de Olomega</em>. <a href="https://cidoc.ambiente.gob.sv/documento/plan-de-manejo-del-humedal-sitio-ramsar-laguna-de-olomega/" target="_blank" rel="noopener noreferrer" class="apa-link">https://cidoc.ambiente.gob.sv/documento/plan-de-manejo-del-humedal-sitio-ramsar-laguna-de-olomega/</a></li>
+                    <li>Secretaría de la Convención de Ramsar. (2021). <em>Ficha Informativa Ramsar para el Sitio núm. 1899: Laguna de Olomega, El Salvador</em> (publicada el 22 de octubre de 2021). <a href="https://rsis.ramsar.org/RISapp/files/RISrep/SV1899RIS_2110_es.pdf" target="_blank" rel="noopener noreferrer" class="apa-link">https://rsis.ramsar.org/RISapp/files/RISrep/SV1899RIS_2110_es.pdf</a></li>
                 </ul>
 
                 <h4><strong>Créditos de Imágenes</strong></h4>
-                <p style="font-size: 0.9rem; margin-bottom: 0.5rem;"></p>
                 <ul style="line-height: 1.8; font-size: 0.9rem;">
-                    <li>Brito, D. (2006, 27 de diciembre). <em>Laguna de Olomega</em> [Fotografía]. Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Laguna_de_olomega.jpg (Licencia CC BY-SA 2.0).</li>
-                    <li>Aguilera, S. (2013, 24 de septiembre). <em>Capilla medalla milagrosa</em> [Fotografía]. Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Capilla_medalla_milagrosa.JPG (Licencia CC BY-SA 3.0).</li>
-                    <li>Fotografías de evidencia de las visitas (Capilla y Laguna): propias, tomadas por el equipo (Capilla: 8 de diciembre de 2026; Laguna: 11 de diciembre de 2026).</li>
+                    <li>Aguilera, S. (2013, 24 de septiembre). <em>Capilla medalla milagrosa</em> [Fotografía]. Wikimedia Commons. <a href="https://commons.wikimedia.org/wiki/File:Capilla_medalla_milagrosa.JPG" target="_blank" rel="noopener noreferrer" class="apa-link">https://commons.wikimedia.org/wiki/File:Capilla_medalla_milagrosa.JPG</a> (Licencia CC BY-SA 3.0).</li>
+                    <li>Brito, D. (2006, 27 de diciembre). <em>Laguna de Olomega</em> [Fotografía]. Wikimedia Commons. <a href="https://commons.wikimedia.org/wiki/File:Laguna_de_olomega.jpg" target="_blank" rel="noopener noreferrer" class="apa-link">https://commons.wikimedia.org/wiki/File:Laguna_de_olomega.jpg</a> (Licencia CC BY-SA 2.0).</li>
+                    <li>Fotografías de evidencia de las visitas y notas manuscritas de campo (Capilla y Laguna): propias, tomadas por el equipo (Capilla: martes 8 de diciembre de 2026, 11:30 a. m.; Laguna: viernes 11 de diciembre de 2026, 9:40 a. m.).</li>
+                    <li>Diagrama entidad-relación (Etapa 2) y recursos gráficos del sitio web: elaboración propia del equipo.</li>
                 </ul>
             </div>
         </div>
     </section>
 
-    <!-- NUEVA SECCIÓN: Equipo -->
+    <!-- Sección: Equipo -->
     <section id="equipo" class="section page-section">
         <div class="container">
             <h2 class="section-title">Nuestro Equipo</h2>
             <p class="text-center" style="margin-bottom: 2rem; color: #64748b;">Estudiantes responsables del desarrollo de este proyecto de patrimonio cultural y natural.</p>
-            
-                       <div class="grid-equipo">
+            <div class="grid-equipo">
                 <div class="card team-card">
                     <span class="team-icon">🎨</span>
                     <h3>Matilde Estefany Aguilar Mejicanos</h3>
@@ -519,23 +531,20 @@
             <h2 class="section-title">Etapa 6: Video de Cierre y Autoevaluación</h2>
             <div class="entregables-box">
                 
-            <h3>Video del Proyecto</h3>
-<p>Mira nuestro recorrido por el sitio web y los hallazgos del trabajo de campo.</p>
+                <h3>Video del Proyecto</h3>
+                <p>Aquí se alojará nuestro recorrido guiado por el sitio web, dos fichas representativas, hallazgos del trabajo de campo y propuesta de conservación.</p>
 
-<div style="width: 100%; display: flex; justify-content: center; margin-bottom: 2rem;">
-    <iframe width="100%" height="450"
-            src="https://www.youtube.com/embed/jXDKAEKP0Uw?si=iMCqDeRgYX_llHvP"
-            title="YouTube video player"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen
-            style="border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.2);">
-    </iframe>
-</div>
-
-
-
+                <div class="video-pendiente-box">
+                    <span class="video-pendiente-icon">🎬</span>
+                    <h4>Video de cierre en preparación</h4>
+                    <p>Este espacio está reservado para la presentación audiovisual del equipo (duración de 3 a 5 minutos, con narración de los seis integrantes).</p>
+                    <div class="video-pendiente-tags">
+                        <span>🖥️ Recorrido del sitio</span>
+                        <span>🏛️🌿 Ficha cultural y natural</span>
+                        <span>🧭 Hallazgo de campo</span>
+                        <span>🤝 Propuesta de conservación</span>
+                    </div>
+                </div>
 
                 <h3 style="margin-top: 2rem;">Documentos de Descarga</h3>
                 <p style="font-size: 0.9rem; margin-bottom: 1rem; color: #64748b;">Descarga los documentos del proyecto en formato PDF.</p>
@@ -543,8 +552,12 @@
                     <a href="assets/pdf/inventario.pdf" target="_blank" class="btn-download">📄 Inventario (PDF)</a>
                     <a href="assets/pdf/fichas.pdf" target="_blank" class="btn-download">📄 Fichas Técnicas (PDF)</a>
                     <a href="assets/pdf/bitacora.pdf" target="_blank" class="btn-download">📄 Bitácora de Campo (PDF)</a>
-                    <!-- Aquí actualicé el nombre del archivo -->
                     <a href="assets/pdf/Etapa_6_Autoevaluacion_Equipo.pdf" target="_blank" class="btn-download">📄 Autoevaluación (PDF)</a>
+                </div>
+
+                <!-- NUEVO BOTÓN VOLVER AL INICIO -->
+                <div style="margin-top: 2.5rem; text-align: center;">
+                    <a href="#inicio" id="btnVolverInicio" class="btn-volver-inicio">⬆️ Volver al inicio</a>
                 </div>
             </div>
         </div>

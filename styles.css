@@ -65,6 +65,8 @@ body {
     display: flex;
     gap: 0.4rem;
     align-items: center;
+    flex-wrap: wrap;
+    justify-content: flex-end;
 }
 
 .nav-links a {
@@ -294,24 +296,6 @@ footer { background: var(--primary-color); color: var(--white); text-align: cent
 .placeholder-box { width: 100%; height: 250px; background-color: #e2e8f0; border: 3px dashed #94a3b8; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; color: #475569; font-weight: bold; padding: 1rem; border-radius: 8px; margin-bottom: 1rem; }
 .placeholder-text { background-color: #fef08a; padding: 1rem; border-left: 5px solid #eab308; margin: 1rem 0; font-style: italic; border-radius: 4px; color: #713f12; }
 
-/* Responsive */
-@media (max-width: 768px) {
-    .page-section { padding-top: 150px; }
-    .navbar { flex-direction: column; padding: 1rem; gap: 0.5rem; }
-    .logo { font-size: 1.1rem; }
-    .nav-links { flex-wrap: wrap; justify-content: center; gap: 0.3rem; width: 100%; }
-    .nav-links a { font-size: 0.8rem; padding: 0.3rem 0.6rem; }
-    
-    .hero.page-section.active {
-        padding: 160px 1rem 2rem 1rem; 
-    }
-    
-    .hero-content { padding: 2rem 1rem; width: 100%; }
-    .hero h1 { font-size: 2.4rem; line-height: 1.1; }
-    .hero h2 { font-size: 1.5rem; }
-    .hero p { font-size: 0.95rem; }
-}
-
 /* =========================================
    VISOR DE PDF (Para la sección de Inventario)
    ========================================= */
@@ -342,12 +326,6 @@ footer { background: var(--primary-color); color: var(--white); text-align: cent
     border-radius: 8px;
     margin-bottom: 1.5rem;
     background-color: #f8fafc; 
-}
-
-@media (max-width: 768px) {
-    .pdf-iframe {
-        height: 450px; 
-    }
 }
 
 /* =========================================
@@ -459,7 +437,7 @@ body {
 /* 1. Alineación al inicio para que no se estiren a la fuerza */
 .grid-fichas { 
     display: grid; 
-    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); 
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); 
     gap: 2rem; 
     align-items: start; 
 }
@@ -583,3 +561,290 @@ body {
 .foto-campo figcaption { font-size: 0.8rem; color: #64748b; font-style: italic; text-align: center; padding-top: 0.5rem; }
 .campo-pendiente { margin-top: 1rem; background: #fef9c3; border-left: 5px solid #eab308; padding: 0.8rem 1rem; border-radius: 4px; font-size: 0.85rem; color: #713f12; }
 .campo-nota-metodologica { background: #eff6ff; border-left: 4px solid #38bdf8; padding: 1rem; border-radius: 6px; margin-bottom: 2rem; font-size: 0.9rem; }
+
+/* =========================================
+   CLASIFICACIÓN DE FICHAS, DIAGRAMA Y VIDEO PENDIENTE
+   ========================================= */
+.fichas-filtros {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+    margin-bottom: 2rem;
+}
+
+.filtro-btn {
+    background-color: var(--white);
+    color: #475569;
+    border: 1px solid #cbd5e1;
+    padding: 0.55rem 1.2rem;
+    border-radius: 25px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.filtro-btn:hover {
+    color: #0369a1;
+    border-color: #93c5fd;
+    background-color: rgba(191, 227, 250, 0.35);
+    transform: translateY(-2px);
+}
+
+.filtro-btn.active {
+    background-color: #BFE3FA;
+    color: #0B4F8A;
+    border-color: #A3D4F5;
+    box-shadow: 0 2px 8px rgba(11, 79, 138, 0.18);
+}
+
+.ficha-card.hidden-by-filter {
+    display: none;
+}
+
+.diagrama-box {
+    margin-top: 2.5rem;
+    background-color: var(--white);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    text-align: center;
+}
+
+.diagrama-box h3 {
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+.diagrama-box p {
+    color: #64748b;
+    font-size: 0.92rem;
+    margin-bottom: 1.5rem;
+}
+
+.diagrama-img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+}
+
+.video-pendiente-box {
+    background: linear-gradient(135deg, #f8fafc, #eff6ff);
+    border: 2px dashed #93c5fd;
+    border-radius: 12px;
+    padding: 2.5rem 1.5rem;
+    margin: 1.2rem 0 2rem 0;
+    text-align: center;
+}
+
+.video-pendiente-icon {
+    font-size: 2.8rem;
+    display: block;
+    margin-bottom: 0.6rem;
+}
+
+.video-pendiente-box h4 {
+    color: var(--primary-color);
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.video-pendiente-box p {
+    color: #475569;
+    font-size: 0.95rem;
+    max-width: 600px;
+    margin: 0 auto 1.2rem auto;
+}
+
+.video-pendiente-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    justify-content: center;
+}
+
+.video-pendiente-tags span {
+    background-color: var(--white);
+    color: var(--primary-color);
+    border: 1px solid #bfdbfe;
+    padding: 0.35rem 0.9rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+/* =========================================
+   RESPONSIVE (CORREGIDO PARA MÓVILES)
+   ========================================= */
+@media (max-width: 1180px) {
+    .navbar { padding: 0.6rem 3%; gap: 0.5rem; }
+    .nav-links a { font-size: 0.88rem; padding: 0.45rem 0.8rem; }
+}
+
+@media (max-width: 768px) {
+    .page-section { padding-top: 175px; }
+    .navbar { flex-direction: column; padding: 1rem; gap: 0.5rem; }
+    .logo { font-size: 1.1rem; }
+    .nav-links { flex-wrap: wrap; justify-content: center; gap: 0.3rem; width: 100%; }
+    .nav-links a { font-size: 0.8rem; padding: 0.3rem 0.6rem; }
+    
+    .hero.page-section.active {
+        padding: 160px 1rem 2rem 1rem; 
+    }
+    
+    .hero-content { padding: 2rem 1rem; width: 100%; }
+    .hero h1 { font-size: 2.4rem; line-height: 1.1; }
+    .hero h2 { font-size: 1.5rem; }
+    .hero p { font-size: 0.95rem; }
+
+    /* Ajustes para el visor de PDF en celular */
+    .pdf-viewer-container {
+        padding: 1rem; /* Menos margen interno para que quepa mejor */
+    }
+
+    .pdf-iframe {
+        height: 400px; /* Más bajito para que no ocupe toda la pantalla */
+        display: block; 
+    }
+
+    /* Ajuste crucial para el botón de descarga */
+    .btn-download {
+        display: block; /* Hace que el botón ocupe todo el ancho disponible */
+        width: 100%;
+        padding: 1rem;
+        font-size: 0.9rem;
+        box-sizing: border-box; 
+        word-wrap: break-word; 
+        white-space: normal;
+        text-align: center;
+    }
+}
+
+
+/* =========================================
+   PORTADA LIMPIA: navbar oculto al inicio
+   ========================================= */
+
+/* Cuando el body tiene la clase portada-activa (sin hash en URL),
+   ocultamos la barra superior y quitamos el padding-top del hero. */
+body.portada-activa .navbar {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(-100%);
+    transition: opacity 0.35s ease, transform 0.35s ease, visibility 0s linear 0.35s;
+}
+
+/* Cuando la portada NO está activa (o el usuario pulsó Explorar / hay hash),
+   la barra aparece con una transición suave. */
+body:not(.portada-activa) .navbar {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+    transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+/* La portada debe ocupar toda la pantalla sin hueco arriba
+   cuando la barra está oculta. */
+body.portada-activa .hero.page-section.active {
+    padding-top: 0 !important;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* En móvil, el hero normalmente tiene padding-top: 160px por la barra fija.
+   Cuando la portada está activa, anulamos ese padding para que no haya hueco. */
+@media (max-width: 768px) {
+    body.portada-activa .hero.page-section.active {
+        padding-top: 1rem !important;
+        min-height: 100vh;
+    }
+}
+
+/* Transición de opacidad en el hero-content para entrada suave (opcional,
+   refuerza la sensación de "limpieza" al cargar la portada). */
+body.portada-activa .hero-content {
+    animation: desvanecer 0.6s ease-out forwards;
+}
+
+/* Evita el salto visual: el navbar ya no reserva espacio cuando está oculto. */
+body.portada-activa {
+    overflow-x: hidden;
+}
+
+/* =========================================
+   PORTADA LIMPIA: NAVBAR OCULTO AL INICIO
+   ========================================= */
+body.portada-activa .navbar {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(-100%);
+    transition: opacity 0.4s ease, transform 0.4s ease, visibility 0s linear 0.4s;
+}
+
+body:not(.portada-activa) .navbar {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+/* Ajuste del Hero para que ocupe el 100vh cuando la barra no está */
+body.portada-activa .hero.page-section.active {
+    padding-top: 0 !important;
+    min-height: 100vh;
+}
+
+/* En móvil, evitamos cualquier espacio vacío en la parte superior */
+@media (max-width: 768px) {
+    body.portada-activa .hero.page-section.active {
+        padding-top: 1rem !important;
+        min-height: 100vh;
+    }
+}
+
+/* Animación suave de entrada del contenido de la portada */
+body.portada-activa .hero-content {
+    animation: desvanecer 0.6s ease-out forwards;
+}
+
+/* =========================================
+   BOTÓN AMARILLO "VOLVER AL INICIO"
+   ========================================= */
+.btn-volver-inicio {
+    display: inline-block;
+    background-color: #facc15; /* Amarillo */
+    color: #422006; /* Marrón oscuro para alto contraste */
+    padding: 0.8rem 2rem;
+    font-size: 1rem;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 30px;
+    box-shadow: 0 4px 10px rgba(250, 204, 21, 0.4);
+    transition: all 0.3s ease;
+}
+
+.btn-volver-inicio:hover {
+    background-color: #eab308; /* Amarillo más oscuro */
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(234, 179, 8, 0.5);
+    color: #000000;
+}
+
+/* Hacerlo responsivo (ancho completo en celulares) */
+@media (max-width: 768px) {
+    .btn-volver-inicio {
+        width: 100%;
+        padding: 1rem;
+        box-sizing: border-box;
+        text-align: center;
+    }
+}

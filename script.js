@@ -1,44 +1,57 @@
 document.addEventListener("DOMContentLoaded", () => {
     const navLinks = document.querySelectorAll('.nav-links a');
     const sections = document.querySelectorAll('.page-section');
-    const btnExplore = document.querySelector('.btn-primary');
+    const btnExplore = document.getElementById('btnExplorar') || document.querySelector('.btn-primary');
+    const btnVolverInicio = document.getElementById('btnVolverInicio'); // Nuevo botón
+    const body = document.body;
+
+    // Función para mostrar u ocultar la barra
+    function actualizarEstadoPortada(esPortada) {
+        if (esPortada) {
+            body.classList.add('portada-activa');
+        } else {
+            body.classList.remove('portada-activa');
+        }
+    }
 
     // Función principal para cambiar de pestaña
     function navigateTo(targetId) {
-        // 1. Ocultar todas las secciones
         sections.forEach(sec => sec.classList.remove('active'));
-        
-        // 2. Quitar el resaltado (active) de todos los botones
         navLinks.forEach(link => link.classList.remove('active'));
 
-        // 3. Mostrar la sección seleccionada
         const targetSection = document.querySelector(targetId);
         if (targetSection) {
             targetSection.classList.add('active');
         }
 
-        // 4. Resaltar el botón correspondiente
-        const targetLink = document.querySelector(`.nav-links a[href="${targetId}"]`);
-        if (targetLink) {
-            targetLink.classList.add('active');
+        if (targetId !== '#inicio') {
+            const targetLink = document.querySelector(`.nav-links a[href="${targetId}"]`);
+            if (targetLink) {
+                targetLink.classList.add('active');
+            }
         }
 
-        // 5. Subir al principio de la página
+        // Si es inicio, activamos modo portada (oculta barra). Si no, mostramos barra.
+        if (targetId === '#inicio') {
+            actualizarEstadoPortada(true);
+        } else {
+            actualizarEstadoPortada(false);
+        }
+
         window.scrollTo(0, 0);
     }
 
-    // Escuchar los clics en el menú de navegación
+    // Escuchar los clics en el menú de navegación superior
     navLinks.forEach(link => {
         link.addEventListener('click', (e) => {
-            e.preventDefault(); // Evita el salto brusco
+            e.preventDefault();
             const targetId = link.getAttribute('href');
-            // Cambiamos la URL sin recargar (para que funcione el botón Atrás)
             history.pushState(null, null, targetId);
             navigateTo(targetId);
         });
     });
 
-    // Escuchar el clic del botón "Explorar el proyecto"
+    // Escuchar el clic del botón azul "Explorar el proyecto"
     if (btnExplore) {
         btnExplore.addEventListener('click', (e) => {
             e.preventDefault();
@@ -48,19 +61,25 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 
-    // Función para cargar la pestaña correcta si el usuario recarga o comparte el enlace
+    // Escuchar el clic del botón amarillo "Volver al inicio"
+    if (btnVolverInicio) {
+        btnVolverInicio.addEventListener('click', (e) => {
+            e.preventDefault();
+            history.pushState(null, null, '#inicio');
+            navigateTo('#inicio'); // Esto activará el modo portada automáticamente
+        });
+    }
+
+    // Cargar la pestaña correcta al abrir o recargar la página
     function loadInitialTab() {
         const hash = window.location.hash;
-        // Si hay un hash en la URL y la sección existe, vamos ahí
         if (hash && document.querySelector(hash)) {
             navigateTo(hash);
         } else {
-            // Si no hay hash, cargamos "Inicio" por defecto
-            navigateTo('#inicio');
+            navigateTo('#inicio'); // Sin hash -> Portada limpia
         }
     }
 
-    // Cargar pestaña inicial al abrir la página
     loadInitialTab();
 
     // Escuchar el botón "Atrás" / "Adelante" del navegador
@@ -71,5 +90,26 @@ document.addEventListener("DOMContentLoaded", () => {
         } else {
             navigateTo('#inicio');
         }
+    });
+
+    // Filtros por tipo de patrimonio en la sección de Fichas Técnicas
+    const filterButtons = document.querySelectorAll('.filtro-btn');
+    const fichaCards = document.querySelectorAll('.ficha-card');
+
+    filterButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+            const filter = btn.getAttribute('data-filter');
+            filterButtons.forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+
+            fichaCards.forEach(card => {
+                const cat = card.getAttribute('data-categoria');
+                if (filter === 'all' || cat === filter) {
+                    card.classList.remove('hidden-by-filter');
+                } else {
+                    card.classList.add('hidden-by-filter');
+                }
+            });
+        });
     });
 });
